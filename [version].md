@@ -5,7 +5,7 @@
 - `cm --version`
 
 ## Usage
-```sh
+```bash
 cm version
 ```
 
