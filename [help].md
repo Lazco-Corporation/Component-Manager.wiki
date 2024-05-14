@@ -6,7 +6,7 @@
 - `cm --help`
 
 ## Usage
-```sh
+```bash
 cm help [command]
 ```
 
