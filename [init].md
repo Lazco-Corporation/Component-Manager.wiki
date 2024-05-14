@@ -4,7 +4,7 @@
 - `cm initialize`
 
 ## Usage
-```sh
+```bash
 cm init [directory]
 ```
 
