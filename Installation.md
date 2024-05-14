@@ -6,6 +6,11 @@ Copy and paste the following command to your terminal.
 bash <(wget -qO- https://short.on-cloud.tw/cm-install-script)
 ```
 
+For fish shell users:
+```sh
+wget -qO- https://short.on-cloud.tw/cm-install-script | bash
+```
+
 ## Windows
 Copy and paste the following command to Powershell.
 ```powershell
