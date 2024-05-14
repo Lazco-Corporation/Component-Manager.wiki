@@ -64,6 +64,6 @@ sudo chmod +x /usr/local/bin/cm
     <a href="Command-Usage">
         Next <b>⇨</b>
         <br>
-        Command-Usage
+        Command Usage
     </a>
 </h1>
