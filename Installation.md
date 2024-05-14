@@ -7,7 +7,7 @@ bash <(wget -qO- https://short.on-cloud.tw/cm-install-script)
 ```
 
 For fish shell users:
-```sh
+```bash
 wget -qO- https://short.on-cloud.tw/cm-install-script | bash
 ```
 
