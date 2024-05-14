@@ -61,9 +61,9 @@ sudo chmod +x /usr/local/bin/cm
 <br>
 <br>
 <h2 align="right">
-    <a href="CLI-Usage">
+    <a href="Command-Usage">
         Next <b>⇨</b>
         <br>
-        CLI Usage
+        Command-Usage
     </a>
 </h1>
